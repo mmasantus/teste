@@ -1,0 +1,67 @@
+PLANO DE ESTUDOS PYTHON (DO ZERO AO AVANÇADO)
+
+Aluno: Marcio Miranda Alves dos Santos
+
+----------------------------------------
+
+FASE 1 — FUNDAMENTOS
+- O que é programação e lógica
+- Instalar Python
+- Variáveis e tipos de dados
+- Entrada e saída (input, print)
+- Operadores
+- Condições (if, else, elif)
+- Laços (for, while)
+
+----------------------------------------
+
+FASE 2 — ESTRUTURAS DE DADOS
+- Listas
+- Tuplas
+- Dicionários
+- Sets
+- Manipulação de dados
+
+----------------------------------------
+
+FASE 3 — FUNÇÕES
+- Funções (def)
+- Parâmetros e retorno
+- Escopo
+- Modularização
+
+----------------------------------------
+
+FASE 4 — ARQUIVOS E ERROS
+- Leitura e escrita de arquivos
+- Manipulação de texto
+- try/except
+
+----------------------------------------
+
+FASE 5 — INTERMEDIÁRIO
+- List comprehension
+- Lambda
+- Bibliotecas (math, random)
+- Introdução a OOP
+
+----------------------------------------
+
+FASE 6 — AVANÇADO
+- Orientação a objetos completa
+- APIs
+- Automação
+- Bibliotecas externas
+
+----------------------------------------
+
+FASE 7 — PROJETOS
+- Calculadora
+- Sistema de cadastro
+- Bot simples
+- Projeto final
+
+----------------------------------------
+
+Regra principal:
+Praticar todos os dias e não pular etapas.

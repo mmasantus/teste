@@ -1,0 +1,5 @@
+print('Meu nome é Márcio!')
+print('Eu estou aprendendo Python!')
+print('Isso é muito divertido!')
+print('Muito bom aprender coisas novas!')
+print('Espero ter constância e evoluir cada vez mais!')
